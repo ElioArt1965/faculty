@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Welcome to Mend Abroad. | Zing Johnson, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Faculty+Glyphic&family=Lily+Script+One&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=1366">
+<meta name="description" content="Mend Abroad plans medical and wellness travel: accredited clinics, flights, recovery stays, private transfers and recovery cruises, all handled by one care coordinator.">
+<meta name="keywords" content="medical travel, medical tourism, wellness travel, recovery stays, hair restoration Istanbul, dental care Mexico City, travel agency">
+<meta name="author" content="Zing Johnson">
+<link href="jQueryAssets/jquery-ui.min.css" rel="stylesheet" type="text/css">
+<script src="jQueryAssets/jquery.min.js" type="text/javascript"></script>
+<script src="jQueryAssets/jquery-ui.min.js" type="text/javascript"></script>
+<style type="text/css">
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #164438;
+	background-image: linear-gradient(rgba(22, 68, 56, 0.86), rgba(22, 68, 56, 0.86)), url(images/bg-costa-rica-rainforest.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	font-family: 'Manrope', sans-serif;
+	font-weight: 500;
+	color: #13201C;
+}
+#wrapper {
+	width: 1366px;
+	display: block;
+	margin: 0 auto;
+	background-color: #FAF7F1;
+	background-image: linear-gradient(rgba(250, 247, 241, 0.8), rgba(250, 247, 241, 0.8)), url(images/bg-sand-texture.jpg);
+	background-size: cover;
+	overflow: hidden;
+}
+* {
+	box-sizing: border-box;
+}
+header {
+	height: 112px;
+	padding: 0 64px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.logo {
+	font-size: 46px;
+	line-height: 1;
+	text-decoration: none;
+	white-space: nowrap;
+}
+.logo-mend {
+	font-family: 'Faculty Glyphic', serif;
+	color: #1F5C4D;
+}
+.logo-abroad {
+	font-family: 'Lily Script One', cursive;
+	color: #E0795B;
+}
+nav a {
+	display: inline-block;
+	font-size: 15px;
+	font-weight: 600;
+	color: #13201C;
+	text-decoration: none;
+	margin-left: 34px;
+	transition: color 0.2s, transform 0.2s;
+}
+nav a:hover {
+	color: #E0795B;
+	transform: translateY(-2px);
+}
+nav a.nav-cta {
+	background-color: #1F5C4D;
+	color: #FAF7F1;
+	padding: 13px 24px;
+	border-radius: 12px;
+	box-shadow: 0 4px 12px rgba(19, 32, 28, 0.18);
+	transition: background-color 0.2s, transform 0.2s;
+}
+nav a.nav-cta:hover {
+	background-color: #E0795B;
+	color: #FAF7F1;
+}
+.hero {
+	display: flex;
+	align-items: flex-start;
+	padding: 20px 64px 0 64px;
+}
+.hero-text {
+	width: 618px;
+	padding-top: 36px;
+}
+.eyebrow {
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	color: #E0795B;
+	margin: 0 0 10px 0;
+}
+h1 {
+	font-family: 'Faculty Glyphic', serif;
+	font-weight: 400;
+	font-size: 78px;
+	line-height: 1.02;
+	letter-spacing: -2px;
+	color: #13201C;
+	margin: 0 0 28px 0;
+	white-space: nowrap;
+}
+h1 em {
+	font-family: 'Lily Script One', cursive;
+	font-style: normal;
+	letter-spacing: 0;
+	color: #1F5C4D;
+}
+.lede {
+	font-size: 19px;
+	line-height: 1.6;
+	width: 500px;
+	margin: 0 0 32px 0;
+}
+.stats {
+	display: flex;
+	justify-content: center;
+	width: 682px;
+	margin-left: -64px;
+}
+.stat {
+	margin: 0 28px;
+	text-align: center;
+}
+.stat strong {
+	display: block;
+	font-family: 'Lily Script One', cursive;
+	font-weight: 400;
+	font-size: 38px;
+	color: #E0795B;
+}
+.stat span {
+	font-size: 14px;
+	opacity: 0.8;
+}
+.hero-image {
+	margin-left: auto;
+	position: relative;
+}
+.hero-image img.hero-photo {
+	display: block;
+	width: 620px;
+	height: 520px;
+	border-radius: 28px;
+}
+.hero-note {
+	position: absolute;
+	left: -56px;
+	bottom: 150px;
+	background-color: #D6E4D8;
+	border-radius: 18px;
+	padding: 18px 22px;
+	width: 240px;
+	box-shadow: 0 18px 40px rgba(19, 32, 28, 0.14);
+	transition: transform 0.25s;
+}
+.hero-note:hover {
+	transform: translateY(-4px);
+}
+.hero-note h2 {
+	font-family: 'Faculty Glyphic', serif;
+	font-weight: 400;
+	font-size: 24px;
+	margin: 0 0 4px 0;
+}
+.hero-note p {
+	font-size: 14px;
+	line-height: 1.5;
+	margin: 0;
+}
+.hero-thumb {
+	position: absolute;
+	right: 20px;
+	bottom: -190px;
+	width: 172px;
+	height: 236px;
+	border-radius: 20px;
+	border: 6px solid #FAF7F1;
+	box-shadow: 0 18px 40px rgba(19, 32, 28, 0.2);
+	overflow: hidden;
+	z-index: 3;
+	transition: transform 0.25s;
+}
+.hero-thumb:hover {
+	transform: translateY(-4px) rotate(-1deg);
+}
+.hero-thumb img {
+	display: block;
+	width: 160px;
+	height: 224px;
+}
+.hero-thumb p {
+	position: absolute;
+	left: 10px;
+	bottom: 10px;
+	margin: 0;
+	padding: 5px 12px;
+	border-radius: 999px;
+	background-color: #FAF7F1;
+	font-size: 13px;
+	font-weight: 600;
+	color: #1F5C4D;
+}
+.booking {
+	position: relative;
+	z-index: 2;
+	width: 1030px;
+	margin: -24px 0 48px 64px;
+}
+#Tabs1 {
+	position: relative;
+	height: 278px;
+	background-color: transparent;
+	background-image: none;
+	border: none;
+	padding: 0;
+	font-family: 'Manrope', sans-serif;
+}
+#Tabs1:before {
+	content: "";
+	position: absolute;
+	top: 54px;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #1F5C4D;
+	border-radius: 0 24px 24px 24px;
+	box-shadow: 0 24px 50px rgba(19, 32, 28, 0.22);
+}
+#Tabs1 ul {
+	height: 54px;
+	background-color: transparent;
+	background-image: none;
+	border: none;
+	border-radius: 0;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	align-items: flex-end;
+}
+#Tabs1 ul:before, #Tabs1 ul:after {
+	display: none;
+}
+#Tabs1 li {
+	background-color: #164438;
+	background-image: none;
+	border: none;
+	border-radius: 16px 16px 0 0;
+	margin: 0 6px 0 0;
+	padding: 0;
+	float: none;
+	top: 0;
+	transition: background-color 0.2s ease-in-out;
+}
+#Tabs1 li a {
+	position: relative;
+	float: none;
+	display: flex;
+	align-items: center;
+	padding: 12px 24px 12px 24px;
+	color: #D6E4D8;
+	font-family: 'Manrope', sans-serif;
+	font-weight: 600;
+	font-size: 15px;
+	outline: none;
+	transition: padding 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+#Tabs1 li a img {
+	width: 22px;
+	height: 22px;
+	margin-right: 10px;
+}
+#Tabs1 li a:after {
+	content: "";
+	position: absolute;
+	left: 24px;
+	right: 24px;
+	bottom: 8px;
+	height: 3px;
+	border-radius: 3px;
+	background-color: #D6E4D8;
+	opacity: 0;
+}
+#Tabs1 li:hover {
+	background-color: #2B7462;
+}
+#Tabs1 li:hover a {
+	color: #FAF7F1;
+	padding-bottom: 18px;
+}
+#Tabs1 li.ui-tabs-active, #Tabs1 li.ui-tabs-active:hover {
+	background-color: #1F5C4D;
+	margin-bottom: 0;
+	padding-bottom: 0;
+}
+#Tabs1 li.ui-tabs-active a {
+	color: #FAF7F1;
+	padding-top: 14px;
+	padding-bottom: 18px;
+	cursor: default;
+}
+#Tabs1 li.ui-tabs-active a:after {
+	opacity: 1;
+}
+#Tabs1 .ui-tabs-panel {
+	position: absolute;
+	top: 54px;
+	left: 0;
+	right: 0;
+	height: 224px;
+	background-color: transparent;
+	padding: 28px 32px 32px 32px;
+	color: #FAF7F1;
+}
+.row {
+	display: flex;
+	align-items: flex-end;
+	margin-bottom: 16px;
+}
+.row:last-child {
+	margin-bottom: 0;
+}
+section {
+	flex: 1;
+	margin-right: 12px;
+}
+.row section:last-child {
+	margin-right: 0;
+}
+section.wide {
+	flex: 2;
+}
+label {
+	display: block;
+	font-size: 13px;
+	font-weight: 600;
+	color: #D6E4D8;
+	margin: 0 0 6px 4px;
+}
+input, select {
+	width: 100%;
+	height: 52px;
+	padding: 0 16px;
+	font-family: 'Manrope', sans-serif;
+	font-weight: 500;
+	font-size: 15px;
+	color: #13201C;
+	background-color: #FAF7F1;
+	border: 2px solid transparent;
+	border-radius: 12px;
+	outline: none;
+	-webkit-appearance: none;
+	appearance: none;
+	transition: border-color 0.2s;
+}
+select {
+	padding-right: 40px;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%2313201C' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+	background-repeat: no-repeat;
+	background-position: right 16px center;
+	cursor: pointer;
+}
+#Tabs1 input, #Tabs1 select {
+	font-family: 'Manrope', sans-serif;
+}
+input:hover, select:hover, input:focus, select:focus {
+	border-color: #E0795B;
+}
+.submit {
+	width: 170px;
+	flex: none;
+	margin-left: 12px;
+	padding: 0;
+	text-align: center;
+	background-color: #E0795B;
+	color: #FAF7F1;
+	font-weight: 700;
+	border: none;
+	border-radius: 12px;
+	cursor: pointer;
+	box-shadow: 0 4px 12px rgba(10, 30, 24, 0.28);
+	transition: background-color 0.2s, color 0.2s, transform 0.2s;
+}
+.submit:hover {
+	background-color: #FAF7F1;
+	color: #1F5C4D;
+	transform: translateY(-2px);
+}
+footer {
+	background-color: #D6E4D8;
+	padding: 28px 64px;
+	display: flex;
+	align-items: center;
+}
+footer .logo {
+	font-size: 30px;
+	margin-right: 64px;
+}
+footer p {
+	font-size: 12px;
+	line-height: 1.7;
+	color: #13201C;
+	margin: 0;
+}
+</style>
+</head>
+
+<body>
+<div id="wrapper">
+	<header>
+		<a class="logo" href="index.html" title="Mend Abroad home"><span class="logo-mend">Mend</span><span class="logo-abroad">Abroad</span></a>
+		<nav>
+			<a href="#">Destinations</a>
+			<a href="#">How it works</a>
+			<a href="#">Treatments</a>
+			<a href="#">Patient stories</a>
+			<a class="nav-cta" href="#">Talk to a care coordinator</a>
+		</nav>
+	</header>
+
+	<main>
+		<div class="hero">
+			<div class="hero-text">
+				<p class="eyebrow">Medical &amp; Wellness Travel</p>
+				<h1>Care that <em>travels</em><br>well.</h1>
+				<p class="lede">Accredited clinics, recovery&#8209;friendly hotels and a coordinator who handles every detail, so all you have to do is heal.</p>
+				<div class="stats">
+					<div class="stat"><strong>140+</strong><span>Accredited clinics</span></div>
+					<div class="stat"><strong>22</strong><span>Countries</span></div>
+					<div class="stat"><strong>24/7</strong><span>Recovery support</span></div>
+				</div>
+			</div>
+			<div class="hero-image">
+				<img class="hero-photo" src="images/hero-istanbul-ortakoy.jpg" width="620" height="520" alt="Ortak&ouml;y Mosque on the Bosphorus at sunset in Istanbul">
+				<div class="hero-note">
+					<h2>Istanbul, 9 nights</h2>
+					<p>Hair restoration + private recovery suite, from $3,450</p>
+				</div>
+				<div class="hero-thumb">
+					<img src="images/thumb-seoul-skyline.jpg" width="160" height="224" alt="Seoul skyline under a pink and purple sky">
+					<p>Seoul &middot; Skin care</p>
+				</div>
+			</div>
+		</div>
+
+		<div class="booking">
+			<div id="Tabs1">
+				<ul>
+					<li><a href="#tabs-1"><img src="images/icon-flights.svg" width="22" height="22" alt="Airplane icon">Flights</a></li>
+					<li><a href="#tabs-2"><img src="images/icon-hotels.svg" width="22" height="22" alt="Hotel icon">Hotels</a></li>
+					<li><a href="#tabs-3"><img src="images/icon-cars.svg" width="22" height="22" alt="Car icon">Cars</a></li>
+					<li><a href="#tabs-4"><img src="images/icon-bundles.svg" width="22" height="22" alt="Bundle icon">Care bundles</a></li>
+					<li><a href="#tabs-5"><img src="images/icon-cruises.svg" width="22" height="22" alt="Cruise ship icon">Recovery cruises</a></li>
+				</ul>
+				<div id="tabs-1">
+					<form>
+						<div class="row">
+							<section><label for="f-from">Leaving from</label><input type="text" id="f-from" placeholder="City or airport"></section>
+							<section><label for="f-to">Going to</label><input type="text" id="f-to" placeholder="Istanbul, Seoul, Mexico City&hellip;"></section>
+						</div>
+						<div class="row">
+							<section><label for="f-dep">Depart</label><input type="date" id="f-dep" class="date"></section>
+							<section><label for="f-ret">Return</label><input type="date" id="f-ret" class="date"></section>
+							<section class="wide"><label for="f-trav">Travelers &amp; cabin</label><select id="f-trav"><option value="1">1 traveler, Economy</option><option value="2">2 travelers, Economy</option><option value="3">1 traveler, Business</option><option value="4">2 travelers, Business</option></select></section>
+							<input type="submit" class="submit" value="Search flights">
+						</div>
+					</form>
+				</div>
+				<div id="tabs-2">
+					<form>
+						<div class="row">
+							<section><label for="h-where">Where to?</label><input type="text" id="h-where" placeholder="City, clinic or hotel"></section>
+						</div>
+						<div class="row">
+							<section><label for="h-in">Check in</label><input type="date" id="h-in" class="date"></section>
+							<section><label for="h-out">Check out</label><input type="date" id="h-out" class="date"></section>
+							<section class="wide"><label for="h-guests">Travelers</label><select id="h-guests"><option value="1">1 traveler, 1 room</option><option value="2">2 travelers, 1 room</option><option value="3">2 travelers, 2 rooms</option></select></section>
+							<input type="submit" class="submit" value="Search hotels">
+						</div>
+					</form>
+				</div>
+				<div id="tabs-3">
+					<form>
+						<div class="row">
+							<section><label for="c-pick">Pick&#8209;up</label><input type="text" id="c-pick" placeholder="Airport, hotel or clinic"></section>
+							<section><label for="c-drop">Drop&#8209;off</label><input type="text" id="c-drop" placeholder="Same as pick&#8209;up"></section>
+						</div>
+						<div class="row">
+							<section><label for="c-date">Pick&#8209;up date</label><input type="date" id="c-date" class="date"></section>
+							<section><label for="c-ptime">Pick&#8209;up time</label><input type="time" id="c-ptime" class="time" value="10:30"></section>
+							<section><label for="c-dtime">Drop&#8209;off time</label><input type="time" id="c-dtime" class="time" value="10:30"></section>
+							<input type="submit" class="submit" value="Search cars">
+						</div>
+					</form>
+				</div>
+				<div id="tabs-4">
+					<form>
+						<div class="row">
+							<section><label for="b-from">Leaving from</label><input type="text" id="b-from" placeholder="City or airport"></section>
+							<section><label for="b-to">Going to</label><input type="text" id="b-to" placeholder="Istanbul, Seoul, Mexico City&hellip;"></section>
+						</div>
+						<div class="row">
+							<section><label for="b-start">Dates</label><input type="date" id="b-start" class="date"></section>
+							<section class="wide"><label for="b-care">Treatment</label><select id="b-care"><option value="1">Hair restoration</option><option value="2">Dental implants &amp; veneers</option><option value="3">Skin &amp; dermatology</option><option value="4">Full health check&#8209;up</option></select></section>
+							<section><label for="b-trav">Travelers</label><select id="b-trav"><option value="1">1 traveler</option><option value="2">2 travelers</option></select></section>
+							<input type="submit" class="submit" value="Build my bundle">
+						</div>
+					</form>
+				</div>
+				<div id="tabs-5">
+					<form>
+						<div class="row">
+							<section><label for="r-region">Going to</label><select id="r-region"><option value="1">Mediterranean</option><option value="2">Caribbean</option><option value="3">Southeast Asia</option></select></section>
+							<section><label for="r-port">Departing from</label><input type="text" id="r-port" placeholder="Port or city"></section>
+						</div>
+						<div class="row">
+							<section><label for="r-date">Departure date</label><input type="date" id="r-date" class="date"></section>
+							<section><label for="r-len">Length</label><select id="r-len"><option value="1">3&ndash;5 nights</option><option value="2">6&ndash;9 nights</option><option value="3">10+ nights</option></select></section>
+							<section><label for="r-trav">Travelers</label><select id="r-trav"><option value="1">1 traveler</option><option value="2">2 travelers</option></select></section>
+							<input type="submit" class="submit" value="Search cruises">
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</main>
+
+	<footer>
+		<a class="logo" href="index.html" title="Mend Abroad home"><span class="logo-mend">Mend</span><span class="logo-abroad">Abroad</span></a>
+		<p>&copy; 2026, Zing Johnson. This is a fictitious web page created solely for the purpose of education and training. All products and people associated with this web page are also fictitious. Any resemblance to real brands, products, or people is purely coincidental. Information provided about the product is also fictitious and should not be construed to be representative of actual products on the market in a similar product category.</p>
+	</footer>
+</div>
+<script type="text/javascript">
+$(function() {
+	$( "#Tabs1" ).tabs();
+});
+</script>
+</body>
+</html>
